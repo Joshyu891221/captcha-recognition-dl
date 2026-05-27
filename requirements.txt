@@ -1,0 +1,11 @@
+torch
+torchvision
+pytorch-lightning
+lightning
+pandas
+scikit-learn
+Pillow
+opencv-python
+matplotlib
+numpy
+tensorboard

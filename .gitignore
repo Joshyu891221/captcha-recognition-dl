@@ -1,0 +1,8 @@
+captcha_image/
+processed_images/
+lightning_logs/
+myenv/
+__pycache__/
+.DS_Store
+*.pyc
+.ipynb_checkpoints/
